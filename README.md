@@ -15,7 +15,7 @@
 - 🧩 Sharpening problem-solving with **Python** on LeetCode (arrays, string/digit manipulation, and more)
 - 🎥 Documenting my web dev journey on **YouTube**
 - 🎯 Aiming to break into India's tech job market — betting on real GitHub projects over certificates
-- - 🌐 Practicing frontend fundamentals — recently rebuilt **Myntra** and a **Spotify** clone with HTML/CSS/JS, and prototyped **StudySync**, a student messaging app concept in React + Tailwind
+- 🌐 Practicing frontend fundamentals — recently rebuilt **Myntra** and a **Spotify** clone with HTML/CSS/JS, and prototyped **StudySync**, a student messaging app concept in React + Tailwind
 
 ---
 
