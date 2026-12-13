@@ -15,6 +15,7 @@
 - 🧩 Sharpening problem-solving with **Python** on LeetCode (arrays, string/digit manipulation, and more)
 - 🎥 Documenting my web dev journey on **YouTube**
 - 🎯 Aiming to break into India's tech job market — betting on real GitHub projects over certificates
+- - 🌐 Practicing frontend fundamentals — recently rebuilt **Myntra** and a **Spotify** clone with HTML/CSS/JS, and prototyped **StudySync**, a student messaging app concept in React + Tailwind
 
 ---
 
@@ -48,6 +49,7 @@
 | 🏪 **Shop Management App** | Desktop app for shop inventory/billing with licensing & cloud backup | `PySide6` `SQLAlchemy` `SQLite3` |
 | 🛍️ **Myntra Clone** | Pixel-focused e-commerce landing page clone | `HTML` `CSS` `Flexbox` |
 | 💬 **StudySync** | Concept messaging app for students | `React` `Tailwind CSS` |
+| 🎵 **Spotify Clone** | Music player UI with an artist sidebar, home section and bottom player bar | `HTML` `CSS` `JavaScript` |
 
 ---
 
